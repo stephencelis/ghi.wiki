@@ -1,14 +1,30 @@
 ## Follow the instructions below to create a new command
 
 1. Create a new file in the [commands directory](https://github.com/stephencelis/ghi/tree/master/lib/ghi/commands) named `my-command.rb`
-2. Do your work in `my-command.rb`. This file should be in a similar format to below (it __must__ contain an execute function):
+2. Do your work in `my-command.rb`. This file should be in a similar format to below (it __must__ contain an execute function and an options function):
     ```ruby
     module GHI
       module Commands
         class My Command < Command
 
+          def options
+              OptionParser.new do |opts|
+                  opts.banner = 'usage: ghi enable'
+                  opts.on '-a', '--all', 'some flag information' do
+                      object[:key] = 'value'
+                  end
+              end
+          end
+
           def execute
-            puts "Hello, world!"
+              begin
+                  options.parse! args
+                  @repo ||= ARGV[0] if ARGV.one?
+              rescue OptionParser::InvalidOption => e
+                  fallback.parse! e.args
+                  retry
+              end
+              puts "Hello, world!"
           end
 
         end

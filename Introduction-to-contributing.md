@@ -4,6 +4,6 @@
 
 If you'd like to make changes to this project then the following basic steps will get you there!
 
-1. [Fork this repo](https://github.com/stephencelis/ghi#fork-destination-box)
+1. Fork [this repo](https://github.com/stephencelis/ghi#fork-destination-box)
 2. Make your changes
 3. [Open a pull request](https://github.com/stephencelis/ghi/compare)

@@ -1,1 +1,1 @@
-# Contributing
+# [Contributing](https://github.com/stephencelis/ghi/wiki/Contributing)

@@ -5,11 +5,11 @@
     ```ruby
     module GHI
       module Commands
-        class My Command < Command
+        class MyCommand < Command
 
           def options
               OptionParser.new do |opts|
-                  opts.banner = 'usage: ghi enable'
+                  opts.banner = 'usage: ghi mycommand'
                   opts.on '-a', '--all', 'some flag information' do
                       object[:key] = 'value'
                   end

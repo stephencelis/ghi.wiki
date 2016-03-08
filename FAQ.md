@@ -55,6 +55,8 @@ sudo apt-get install ncurses-term
 Don't forget to reload your config file (e.g. `source ~/.bashrc`) or
 just reopen your terminal.
 
+FreeBSD users will need the package `devel/ncurses`.
+
 - __What about cygwin‽__
 
 `less` can be problematic... you can use `less -R`.

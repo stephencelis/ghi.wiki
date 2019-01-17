@@ -2,13 +2,15 @@
 
 - __Can I authenticate without a password?__
 
-Yes, you may generate a personal access token. Visit [github.com/settings/tokens/new][gh-token-page]
+Yes, you may generate a personal access token. Visit [github.com/settings/tokens/new][gh-token-page] to create your token:
 
-![personal access token page with "repo" checked](https://i.imgur.com/s1N6cw6.png)
+> ![personal access token page with "repo" checked](https://i.imgur.com/s1N6cw6.png)
 
 Click "Generate Token"
 
-![example 40 hex char access token](https://i.imgur.com/25BVLP6.png)
+> ![example 40 hex char access token](https://i.imgur.com/25BVLP6.png)
+
+<!-- note: the code in the image is just crypto.randomBytes(20).toString('hex') -->
 
 Then configure `ghi` to use your token.
 

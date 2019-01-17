@@ -1,5 +1,23 @@
 ## FAQ
 
+- __Can I authenticate without a password?__
+
+Yes, you may generate a personal access token. Visit [github.com/settings/tokens/new][gh-token-page]
+
+![personal access token page with "repo" checked](https://i.imgur.com/s1N6cw6.png)
+
+Click "Generate Token"
+
+![example 40 hex char access token](https://i.imgur.com/25BVLP6.png)
+
+Then configure `ghi` to use your token.
+
+```
+git config --global ghi.token 036a0402c51c9a3f7de405793d12cffe6ae354d5
+```
+
+[gh-token-page]: https://github.com/settings/tokens/new
+
 - __Where does ghi look for issues?__
 
 By default, ghi looks for GitHub issues by resolving the current working
